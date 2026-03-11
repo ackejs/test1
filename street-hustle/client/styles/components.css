@@ -1,0 +1,64 @@
+﻿.button {
+  border: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.card {
+  background: var(--bg-card);
+  border-radius: 14px;
+  padding: 12px;
+  margin: 8px 0;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.badge {
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 12px;
+  background: var(--bg-secondary);
+  color: var(--text-secondary);
+}
+
+.nav-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-secondary);
+  padding: 8px;
+  flex: 1;
+}
+
+.nav-btn.active {
+  color: var(--accent-gold);
+}
+
+.toast {
+  background: var(--bg-card);
+  color: var(--text-primary);
+  padding: 10px 14px;
+  border-left: 4px solid var(--accent-green);
+  margin: 8px;
+  border-radius: 8px;
+  animation: slide-in-up 0.25s ease;
+}
+
+.toast.error { border-left-color: var(--accent-red); }
+.toast.info { border-left-color: var(--accent-purple); }
+
+.modal {
+  background: var(--bg-card);
+  border-radius: 16px;
+  padding: 16px;
+  max-width: 320px;
+  margin: 10vh auto;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+}

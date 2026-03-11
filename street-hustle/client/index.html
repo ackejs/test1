@@ -1,0 +1,80 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>Street Hustle</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="styles/theme.css" />
+  <link rel="stylesheet" href="styles/animations.css" />
+  <link rel="stylesheet" href="styles/components.css" />
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body>
+  <div id="loading-screen">
+    <div class="logo">
+      <div class="logo-text">Street Hustle</div>
+      <div class="logo-sub">Loading...</div>
+    </div>
+  </div>
+
+  <div id="game-container" class="hidden">
+    <header id="header">
+      <div class="user-info">
+        <div id="username">Anonymous</div>
+        <div class="level-bar">
+          <div id="level-fill"></div>
+        </div>
+      </div>
+      <div class="money-display" id="money-display">$0</div>
+    </header>
+
+    <main id="main-content">
+      <section id="tab-tap" class="tab active">
+        <div class="tap-area">
+          <canvas id="fx-canvas"></canvas>
+          <button id="tap-button">Tap</button>
+        </div>
+        <div class="tap-stats">
+          <div id="tap-power">Tap Power: 5</div>
+          <div id="passive-income">Passive: $0 /s</div>
+        </div>
+      </section>
+
+      <section id="tab-business" class="tab">
+        <div id="business-list" class="list"></div>
+      </section>
+
+      <section id="tab-characters" class="tab">
+        <div id="character-grid" class="grid"></div>
+      </section>
+
+      <section id="tab-cases" class="tab">
+        <div id="case-list" class="cases"></div>
+      </section>
+
+      <section id="tab-leaderboard" class="tab">
+        <div id="leaderboard-list" class="list"></div>
+      </section>
+
+      <section id="tab-referral" class="tab">
+        <div id="referral-content" class="list"></div>
+      </section>
+    </main>
+
+    <nav id="bottom-nav">
+      <button data-tab="tap" class="nav-btn active" id="nav-tap"></button>
+      <button data-tab="business" class="nav-btn" id="nav-business"></button>
+      <button data-tab="characters" class="nav-btn" id="nav-characters"></button>
+      <button data-tab="cases" class="nav-btn" id="nav-cases"></button>
+      <button data-tab="leaderboard" class="nav-btn" id="nav-leaderboard"></button>
+      <button data-tab="referral" class="nav-btn" id="nav-referral"></button>
+    </nav>
+  </div>
+
+  <div id="toast-container"></div>
+  <div id="modal-overlay" class="hidden"></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

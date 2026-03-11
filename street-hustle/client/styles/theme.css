@@ -1,0 +1,33 @@
+﻿:root {
+  --bg-primary: #0a0a0f;
+  --bg-secondary: #12121a;
+  --bg-card: #1a1a2e;
+  --accent-gold: #ffd700;
+  --accent-green: #00ff88;
+  --accent-red: #ff4444;
+  --accent-purple: #9b59b6;
+  --text-primary: #ffffff;
+  --text-secondary: #aaaaaa;
+  --rarity-common: #9e9e9e;
+  --rarity-rare: #2196f3;
+  --rarity-epic: #9c27b0;
+  --rarity-legendary: #ff9800;
+  --tap-button-size: min(200px, 45vw);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Trebuchet MS', system-ui, sans-serif;
+  background: radial-gradient(circle at top, #1a1a2e 0%, #0a0a0f 60%);
+  color: var(--text-primary);
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hidden {
+  display: none;
+}
